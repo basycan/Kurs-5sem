@@ -1,0 +1,21 @@
+{
+  "split_seed": 42,
+  "model": {
+    "hidden_size": 24,
+    "layers": 1,
+    "dropout": 0.25
+  },
+  "training": {
+    "seed": 42,
+    "epochs": 220,
+    "patience": 45,
+    "batch_size": 16,
+    "learning_rate": 0.003,
+    "weight_decay": 0.0001
+  },
+  "comparison": {
+    "layers": [1, 2, 3, 4],
+    "dropout": [0.0, 0.25, 0.5],
+    "extra_seeds": [43, 44]
+  }
+}
